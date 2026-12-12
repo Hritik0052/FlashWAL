@@ -1,0 +1,58 @@
+# ──────────────────────────────────────────────
+# Python
+# ──────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+*.so
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Testing & coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Type checking
+.mypy_cache/
+
+# ──────────────────────────────────────────────
+# Rust
+# ──────────────────────────────────────────────
+target/
+Cargo.lock
+
+# ──────────────────────────────────────────────
+# Maturin (Python + Rust build tool)
+# ──────────────────────────────────────────────
+*.d
+
+# ──────────────────────────────────────────────
+# IDE & OS
+# ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ──────────────────────────────────────────────
+# Project-specific
+# ──────────────────────────────────────────────
+wal_data/
+*.log
+
+# Dev plan docs (not part of the distributed package)
+DEV_PLAN/
